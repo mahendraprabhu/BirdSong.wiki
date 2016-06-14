@@ -1,6 +1,4 @@
 # Welcome to the BirdSong wiki!
-***
-
 
 This is the place to document how I implement doing Audio analysis on Python. 
 
