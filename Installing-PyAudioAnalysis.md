@@ -3,9 +3,7 @@ Follow the instructions given in
 
 [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis/wiki/2.-General)
 
-Do the following for Raspberry pi:
-
-I would like to create a Python directory to put all my python codes in them. 
+I am summarizing the commands that I had done to install pyAudioAnalysis in raspberry pi. I would like to create a Python directory to put all my python codes in them. 
 
 ```
 mkdir Python
