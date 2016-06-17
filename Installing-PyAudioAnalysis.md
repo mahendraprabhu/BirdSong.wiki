@@ -6,5 +6,11 @@ Follow the instructions given in
 
 Do the following for Raspberry pi:
 
+I would like to create a Python directory to put all my python codes in them. 
+
+`mkdir Python`
+
+`cd Python`
+
 `git clone https://github.com/tyiannak/pyAudioAnalysis.git`
 
