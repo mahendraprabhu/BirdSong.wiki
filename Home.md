@@ -10,3 +10,5 @@ Create a dedicated directory from the root where you intend to place the audio f
 **Command to record loop audio on rapsberry pi**
 
 `sudo arecord -D plughw:0 --max-file-time 30 test.wav`
+
+**Added additional comments to my project**
