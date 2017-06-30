@@ -18,5 +18,20 @@ I have not been happy with the recording performances so I restarted the project
 
 I went back to using the Kinobo USB microphone (https://www.amazon.com/gp/product/B00IR8R7WQ/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1). Could record audio by executing the following command: 
 
-`arecord -D plughw:1 -c1 -r 48000 -f S32_LE -t wav -V mono -v file11.wav
-`
+Find where this device is located by issuing the following command:
+
+     arecord -l
+
+Find the device number. For example this outputs 
+>**** List of CAPTURE Hardware Devices ****
+>**card 1: Device [USB PnP Sound Device], device 0: USB Audio [USB Audio]**
+**>  Subdevices: 1/1**
+**>  Subdevice #0: subdevice #0**
+>card 2: sndrpisimplecar [snd_rpi_simple_card], device 0: simple-card_codec_link snd-soc-dummy-dai-0 []
+>  Subdevices: 1/1
+>  Subdevice #0: subdevice #0
+
+The device number that we have for this USB microphone is Card 1. This information goes into the following command:
+
+     arecord -D plughw:1 -c1 -r 48000 -f S32_LE -t wav -V mono -v file11.wav
+
